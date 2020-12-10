@@ -1,4 +1,4 @@
-Kod içerisinde yorumlarda anlaşıldığı üzeri OTA ile ESP'ye kod yüklemek oldukça basit. 
+Resimlerde kod içerisinde yorumlarda anlaşıldığı üzere OTA ile ESP'ye kod yüklemek oldukça basit. 
 İlk önce WiFi'ye bağlanmak için gerekli kütüphaneleri yüklüyoruz ki, zaten ESP kullanıyorsanız bunu büyük ihtimalle yapmışınızdır. 
 Sonra OTA üzeri kod yükleyebilmek için ArduinoOTA kütüphanesini Arduino IDE içerisinden ekliyoruz. Bu kütüphane ile birlikte OTA için kullanabileceğimiz bir sürü yeni komut (fonksiyon) eklenmekte. Bize gerekli olanlar ise oldukça az. 
 Bu fonksiyonları void setup() { .. } içerisinde kurulum için herhangi bir yere yerleştirmemiz yeterli olacaktır
