@@ -36,6 +36,9 @@ Biz bu kısa kodda serial monitör üzerinden ip numarası ve kod içinde kendim
 
 Şimdi sıra geldi OTA üzeri yeni kod yüklemeye.
 Şimdi bunu denemek için ESP'yi Bilgisayar USB bağlantısından söküp WiFi erişiminin olduğu herhangi bir yerde USB Şarj aletine yada bir PowerBank'a bağlayıp başlatıyoruz. Eğer ESP'niz daha sonra Vin üzerinden beslenecekse bu da sorun değil. Maksat OTA üzeri kod yüklerken bilgisayara bağlanmamış olması. 
+
+![](https://github.com/Seelenkind/ESP-8266-OTA/blob/main/resimler/10%20ESP01%20OTA%20PowerBankk.jpg)
+
 Kodumuzda ufak bir değişiklik yaparak version numarasını değiştirelim. Siz kendi kodunuzda istediğiniz değişikliği yapabilirsiniz. 
 Bunu yaptıktan sonra yüklemek için port seçimi yapmamız gerekecek. Eğer ESP başarılı bir şekilde WiFi'ye bağlanıp ip numarası aldıysa Port seçenekleri arasında ip numarası ve hostname olarak gözükecektir. 
 
@@ -63,7 +66,7 @@ Putty aracılığı ile Telnet bağlantısı ile bağlandıktan sonra ESP'mizde 
 şimdilik buraya kadar. Telnet üzeri ESP'ye komut gönderme işlemini çözdükten sonra buraya ekleme yapacağım .
 Takipte kalın !
 
-![](https://github.com/Seelenkind/ESP-8266-OTA/blob/main/resimler/10%20ESP01%20OTA%20PowerBankk.jpg)
+
 
 
  
