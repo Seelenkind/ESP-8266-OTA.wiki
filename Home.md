@@ -48,13 +48,20 @@ Parola girildikten sonra WiFi üzerinden kod yükleme işlemi başlayacaktır.
 ![](https://github.com/Seelenkind/ESP-8266-OTA/blob/main/resimler/5%20upload%20OTA.jpg)
 
 Kod yükleme işlemi tamamlandıktan sonra ESP yeniden başlayacak ve yeni kod ile yoluna devam edecektir. 
-Peki değişiklik olmuş mu serial monütör üzerinden kontrol edebilecekmiyiz ? ESP'yi bu şekilde çalıştırdıktan sonra şöyle bir sorun ile karşılaşacağız. PC'ye bağlı olmadığı için serial monütör üzerinden serial.Print() ile yazılanları okumamız doğal olarak mümkün olmayacaktır. Onun için kodumuza kütüphaneler ile birlikte gelen Telnet Client ekledik. Örneğin Putty gibi uzaktan bağlanabileceğimiz bir program ile ip numarası girerek ESP ile bağlantı kurabileceğiz. 
+Peki değişiklik olmuş mu serial monütör üzerinden kontrol edebilecekmiyiz ? ESP'yi bu şekilde çalıştırdıktan sonra şöyle bir sorun ile karşılaşacağız. PC'ye bağlı olmadığı için serial monütör üzerinden serial.Print() ile yazılanları okumamız doğal olarak mümkün olmayacaktır. Onun için kodumuza kütüphaneler ile birlikte gelen Telnet Client ekledik. Örneğin Putty gibi uzaktan bağlanabileceğimiz bir program ile ip numarası yada hostname.local girerek ESP ile bağlantı kurabileceğiz. 
 
 ![](https://github.com/Seelenkind/ESP-8266-OTA/blob/main/resimler/7%20putty.jpg)
+![](https://github.com/Seelenkind/ESP-8266-OTA/blob/main/resimler/9%20putty%20hostname.jpg)
 
 Putty aracılığı ile Telnet bağlantısı ile bağlandıktan sonra ESP'mizde kodladığımız üzere bilgileri serial monitorde okuyormuşcasına takip edebileceğiz. 
 
 ![](https://github.com/Seelenkind/ESP-8266-OTA/blob/main/resimler/8%20putty%20connected.jpg)
+
+şimdilik buraya kadar. Telnet üzeri ESP'ye komut gönderme işlemini çözdükten sonra buraya ekleme yapacağım .
+Takipte kalın !
+
+
+ 
 
 
 
