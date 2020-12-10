@@ -22,3 +22,15 @@ Kodu yüklemeden önce versiyon numarasını kaçtan başlatacaksanız değişti
 Kullandığımız kod bu dosyayı açacak ve içindeki versiyon numarasına bakacak. Eğer bulduğu sayı kod içindeki aktüel sayıdan büyük ise update işlemini başlatacak. 
 
 ![](https://github.com/Seelenkind/ESP-8266-OTA/blob/main/resimler/14%20OTA%20HTTP%20get%20version.jpg)
+
+Kodumuzun aktüel halini PC'de bağlı iken yükle tuşuna basarak yüklüyorduk. Şimdi aktüel kodu *.bin uzantısı ile oluşturmak için Cntrl+ALT+S tuşlarına aynı anda basarak yada Menü çubuğundan Taslak/Derlenmiş binary'i çıkar seçenegi ile oluşturuyoruz. 
+
+![](https://github.com/Seelenkind/ESP-8266-OTA/blob/main/resimler/15%20OTA%20HTTP%20get%20firmware.jpg)
+
+Bu işlemi yaptıktan sonra seçtiğimiz board ismi kodumuzun dosya ismi peşine eklenerek bir .bin dosyası oluşturularak .ino dosyası yanına kayıt edilecektir. 
+
+![](https://github.com/Seelenkind/ESP-8266-OTA/blob/main/resimler/16%20OTA%20HTTP%20get%20firmware%20ismi.jpg)
+
+Oluşturduğumuz firmware dosyasını yine versiyon dosyasını yüklediğimiz gibi internete yükleyip adresini kodumuzda dosya ismi ile birlikte ekleyeceğiz. 
+
+
