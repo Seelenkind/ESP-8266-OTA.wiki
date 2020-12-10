@@ -38,6 +38,16 @@ Bunu yaptıktan sonra yüklemek için port seçimi yapmamız gerekecek. Eğer ES
 
 ![](https://github.com/Seelenkind/ESP-8266-OTA/blob/main/resimler/3%20OTA%20ip%20port%20se%C3%A7imi.jpg)
 
+Bilindik şekilde kodu yükle butonuna basınca kod derlenip WiFi üzerinden ESP'ye gönderilecek. Void loop() içerisindeki ArduinoOTA.handle(); komutu kodu ara belleğe alıp oradan kalıcı belleğe yükleyerek aktüalize işlemini gerçekleştirecektir. 
+Eğer kod yüklemek için parola fonksiyonu eklediyseniz bir kereliğine sizden belirlediğiniz parola sorgulanacaktır 
+
+![](https://github.com/Seelenkind/ESP-8266-OTA/blob/main/resimler/4%20parola.jpg)
+
+Parola girildikten sonra WiFi üzerinden kod yükleme işlemi başlayacaktır. 
+
+https://github.com/Seelenkind/ESP-8266-OTA/blob/main/resimler/5%20upload%20OTA.jpg
+
+
 
 
 
