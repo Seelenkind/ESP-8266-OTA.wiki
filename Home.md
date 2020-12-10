@@ -31,6 +31,18 @@ Biz bu kısa kodda serial monitör üzerinden ip numarası ve kod içinde kendim
 
 ![](https://github.com/Seelenkind/ESP-8266-OTA/blob/main/resimler/2%20com%20upload%20sonras%C4%B1.jpg) 
 
+Şimdi sıra geldi OTA üzeri yeni kod yüklemeye.
+Şimdi bunu denemek için ESP'yi Bilgisayar USB bağlantısından söküp WiFi erişiminin olduğu herhangi bir yerde USB Şarj aletine yada bir PowerBank'a bağlayıp başlatıyoruz. Eğer ESP'niz daha sonra Vin üzerinden beslenecekse bu da sorun değil. Maksat OTA üzeri kod yüklerken bilgisayara bağlanmamış olması. 
+Kodumuzda ufak bir değişiklik yaparak version numarasını değiştirelim. Siz kendi kodunuzda istediğiniz değişikliği yapabilirsiniz. 
+Bunu yaptıktan sonra yüklemek için port seçimi yapmamız gerekecek. Eğer ESP başarılı bir şekilde WiFi'ye bağlanıp ip numarası aldıysa Port seçenekleri arasında ip numarası ve hostname olarak gözükecektir. 
+
+![](https://github.com/Seelenkind/ESP-8266-OTA/blob/main/resimler/3%20OTA%20ip%20port%20se%C3%A7imi.jpg)
+
+
+
+
+ESP'yi bu şekilde çalıştırdıktan sonra şöyle bir sorun ile karşılaşacağız. PC'ye bağlı olmadığı için serial monütör üzerinden serial.Print() ile yazılanları okumamız doğal olarak mümkün olmayacaktır. Onun için 
+
 
 
 
