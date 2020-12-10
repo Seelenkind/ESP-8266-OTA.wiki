@@ -7,8 +7,12 @@ Kullandığımız kod çok uzun gibi gözükse de güncellemeyi yapan aslında s
 
 ![](https://github.com/Seelenkind/ESP-8266-OTA/blob/main/resimler/11%20OTA%20HTTP%20get%20library.jpg)
 
-İkinci olarak değiştirmemiz gereken konu versiyon dosyasını sakladığımız adres ve firmware dosyasını sakladığımız adres. 
-Bu adreslere password kullanmadan http ile erişim yapma imkanımız olmalı. Bunun için ücreti yada ücretsiz web hosting sağlayan bir servisten hizmet alıp ftp yada web upload ile dosya aktarabilme imkanımız olmalı. 
+İkinci olarak değiştirmemiz gereken konu, versiyon dosyasını sakladığımız adres ve firmware dosyasını sakladığımız adres. 
+Bu adreslere password kullanmadan http ile erişim yapma imkanımız olmalı. Bunun için ücretli yada ücretsiz web hosting sağlayan bir servisten hizmet alıp ftp yada web upload ile dosya aktarabilme imkanımız olmalı. 
 Ben güncelleme için zaten kullandığım internet sayfama bir alt sayfa açıp update dosyalarımı oraya yüklüyorum. 
 
 ![](https://github.com/Seelenkind/ESP-8266-OTA/blob/main/resimler/12%20OTA%20HTTP%20get%20update%20adress.jpg)
+
+Nasıl oluşturulacağını birazdan ele alacağımız bu iki dosya internete yükledikten sonra bu şekilde kontrol edilmeyi ve indirilmeyi bekliyorlar. 
+
+![](https://github.com/Seelenkind/ESP-8266-OTA/blob/main/resimler/13%20OTA%20HTTP%20get%20update%20file%20upload.jpg)
