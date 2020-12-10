@@ -60,6 +60,8 @@ Putty aracılığı ile Telnet bağlantısı ile bağlandıktan sonra ESP'mizde 
 şimdilik buraya kadar. Telnet üzeri ESP'ye komut gönderme işlemini çözdükten sonra buraya ekleme yapacağım .
 Takipte kalın !
 
+![](https://github.com/Seelenkind/ESP-8266-OTA/blob/main/resimler/10%20ESP01%20OTA%20PowerBankk.jpg)
+
 
  
 
