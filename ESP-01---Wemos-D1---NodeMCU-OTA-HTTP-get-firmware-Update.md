@@ -47,10 +47,16 @@ Siz bu süreyi tabii ki günde bir yada 6 saate bir gibi hangi sıklıkta istiyo
 Süre dolunca checkForUpdates() fonsiyonu çağrılıcak ve update kontrol işlemi başlayacaktır. Eğer şimdiye dek her şeyi doğru yaptıysak 
 fonksiyon internet üzerinden verdiğimiz adreste firmware.version dosyasını açacak içindeki sayıyı bir değişkene kayıt edecek. Sonra bu sayıyı kod içinde yazdığımız versiyon numarası ile karşılaştıracak. İki numarada aynı olacağından versiyon aktüel diye update işlemi yapmayacak ve bunu Serial monitör üzerinden gösterecek. 
 Bu döngü her 30 saniyede bir tekrarlanacak, tabi bu arada ESP diğer görevlerini de yapmalı ve siz kodunuzu gerektiği yerlere eklemelisiniz. 
+
+![](https://github.com/Seelenkind/ESP-8266-OTA/blob/main/resimler/17%20OTA%20HTTP%20get%20version%20check.jpg)
+
 Update nasıl olacak ? 
 İlk önce kodumuzda gerekli değişiklikleri yaptıktan sonra kod içindeki versiyon numarasını ve bilgisayarımızda kayıtlı firmware.version içindeki numarayı bir artıracağız. Bilgisayarımızda kayıtlı .bin dosyasını karışıklık olmasın diye silebiliriz. 
 Menüden Taslak/Derlenmiş binary'i çıkar metodu ile kodumuzun aktüel firmware'sinini oluşturup bu iki dosyayı web sayfasına yükleyeceğiz. Yükleme sırasında sorunlar oluşmaması açısından eski dosyaları web sayfasından da silmek en sağlıklısı. Bu iki dosya yüklendikten sonra bizim işimiz bitmiş olacaktır. 
 Daha önceki kodda belirlediğimiz sürede ESP update var mı diye bakacak. firmware.version dosyası içindeki sayıyı halen çalışan kod içindeki sayı ile karşılaştıracak. Bir artırarak kayıt edip yüklediğimiz için yüklediğimiz .bin dosyasını indirip update yapacak. 
+
+![](https://github.com/Seelenkind/ESP-8266-OTA/blob/main/resimler/18%20OTA%20HTTP%20get%20update.jpg)
+
 Bir daha ki kontrolde intertteki version numarası aktüalize edilmiş kodun içindeki versiyon numarası ile aynı olacağı için ilk kez çalıştırdığımızdaki gibi update işlemi yapmayacak. 
 
 Bu yöntemle sadece bir kez aktüel firmware'i web sayfasına upload ederek yüzlerce / binlerce ESP'ye aktüel kod yüklemek mümkün olacaktır. 
