@@ -9,7 +9,7 @@ Kullandığımız kod çok uzun gibi gözükse de güncellemeyi yapan aslında s
 
 İkinci olarak değiştirmemiz gereken konu, versiyon dosyasını sakladığımız adres ve firmware dosyasını sakladığımız adres. 
 Bu adreslere password kullanmadan http ile erişim yapma imkanımız olmalı. Bunun için ücretli yada ücretsiz web hosting sağlayan bir servisten hizmet alıp ftp yada web upload ile dosya aktarabilme imkanımız olmalı. 
-Ben güncelleme için zaten kullandığım internet sayfama [Hilmi-Soenmez.com](www.hilmi-soenmez.com) bir alt sayfa açıp ( /esp01 ) update dosyalarımı oraya yüklüyorum. Siz dosyaları dilediğiniz yere yükleyebilirsiniz. Yalnız örneğinde gözüktüğü gibi komple adresi ve dosya ismini internet tarayıcısına girip Enter'a bastığınızda sorunsuz erişebilmelisiniz. 
+Ben güncelleme için zaten kullandığım internet sayfama [www.hilmi-soenmez.com](http://www.hilmi-soenmez.com) bir alt sayfa açıp ( /esp01 ) update dosyalarımı oraya yüklüyorum. Siz dosyaları dilediğiniz yere yükleyebilirsiniz. Yalnız örneğinde gözüktüğü gibi komple adresi ve dosya ismini internet tarayıcısına girip Enter'a bastığınızda sorunsuz erişebilmelisiniz. 
 
 ![](https://github.com/Seelenkind/ESP-8266-OTA/blob/main/resimler/12%20OTA%20HTTP%20get%20update%20adress.jpg)
 
