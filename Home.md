@@ -15,6 +15,8 @@ Setup içerisinde kurulumu yaptıktan sonra void loop() içerisinde sadece bir s
 kodun diğer kısmı sizin ihtiyacınıza göre zaten yazmış oldunuz kesimlerdir. 
 ESP'yi OTA üzeri update edebilmek için bu satırları kodumuza ekledikten sonra bir kez USB kablo ile ve bilindik üzeri port seçerek yüklemek ve kod yüklendikten sonra yeniden başlamasını sağlamak yeterli olacaktır. 
 Artık Kod yüklemek için diğer fotoğraflarda tarif edildiği üzere COM port yerinden ip numarası ve Host Name'i gözüken ESP'yi seçip gönder tuşuna basmak yeterli olacaktır. 
+![Kod ve tarifi](https://github.com/Seelenkind/ESP-8266-OTA/blob/main/resimler/0%20kod.jpg)
+
 
 
 
