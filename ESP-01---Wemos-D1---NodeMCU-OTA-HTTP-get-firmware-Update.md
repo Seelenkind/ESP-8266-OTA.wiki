@@ -3,3 +3,6 @@ Arduino ve ESP'lerde biz bunu sıkça yapmak zorunda kalıyoruz. Kervan yolda di
 Ama ESP'nin bağlandığı WiFi'ye erişimimiz yoksa hatta ESP çok uzak bir yerde görev yapıyorsa ne yapmalıyız ? 
 Bunun için ESP'nin internet üzerinden HTTP get komutu ile güncelleme yapmasını ele alacağız. 
 Kullandığımız kod çok uzun gibi gözükse de güncellemeyi yapan aslında sadece bir satır. Diğer satırlar başka bir dosyada güncelleme var mı diye kontrol ediyor, güncelleme yapılırken hata oluşursa güncelleme iptal ediliyor ve ESP'nin donup kalmasına mani olunuyor. 
+İlk etapta kodu indirdikten sonra değiştirmemiz gereken versiyon numarası. Bu versiyon numarasını yüklemek istediğimiz update'ten önce +1 artırmamız gerekiyor. Çünkü kullandığımız kod update yapmadan önce internette firmware.version isimli dosyada saklı versiyon numarası ile karşılaştırılıyor. Eğer internetteki rakam kod içindeki rakamdan büyükse yeni versiyon hazır olduğu kabul ediliyor ve yeni firmware indiriliyor. 
+
+![](https://github.com/Seelenkind/ESP-8266-OTA/blob/main/resimler/11%20OTA%20HTTP%20get%20library.jpg)
