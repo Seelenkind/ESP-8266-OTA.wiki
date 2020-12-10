@@ -1,0 +1,5 @@
+Cep telefonlarından alışkın olduğumuz bir olay, yeni bir firmware hazır olunca otomatik olarak cep telefonumuza indirilir, update yüklenir, ceptelefonu yeniden başlatılır ve yeni fonksiyonlar hazır olur, sorunlar giderilmiş olur. 
+Arduino ve ESP'lerde biz bunu sıkça yapmak zorunda kalıyoruz. Kervan yolda dizilir misali başlıyoruz programlamaya ve değişiklikler kodladıkça takıyoruz PC'ye yüklüyoruz yeni kodu. ESP yanımızda olduğu müddetçe bu sorun değil. Hatta diğer anlatımda sürekli tak çıkar yapmamak için OTA üzeri kod güncellemeyi ele aldık ve oldukça zevkli bir deneyimdi. 
+Ama ESP'nin bağlandığı WiFi'ye erişimimiz yoksa hatta ESP çok uzak bir yerde görev yapıyorsa ne yapmalıyız ? 
+Bunun için ESP'nin internet üzerinden HTTP get komutu ile güncelleme yapmasını ele alacağız. 
+Kullandığımız kod çok uzun gibi gözükse de güncellemeyi yapan aslında sadece bir satır. Diğer satırlar başka bir dosyada güncelleme var mı diye kontrol ediyor, güncelleme yapılırken hata oluşursa güncelleme iptal ediliyor ve ESP'nin donup kalmasına mani olunuyor. 
