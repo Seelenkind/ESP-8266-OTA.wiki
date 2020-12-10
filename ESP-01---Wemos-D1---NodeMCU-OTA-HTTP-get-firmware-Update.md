@@ -63,6 +63,7 @@ Bu yöntemle sadece bir kez aktüel firmware'i web sayfasına upload ederek yüz
 Ayrıca siz Ankarada, ESP Hakkaride interte bağlı olarak çalışır durumda olduktan sonra güncelleme yapmanız sorun olmayacaktır çünkü ESP kodunu kendisi bulup kendi kendini güncelleyecektir. 
 
 Güncelleme yamadan önce elbette yakınınızda bir prototipte deneme yapmanız tavsiye edilir. ESP hangi görevi yapıyorsa güncelleme sırasında devre dışı olacak ve resetten sonra beklenmedik aktiviteler yapabilir. Bunun için gerekiyorsa önlemler alınmalı. 
+Kodun içinde diğer projede olduğu gibi bir Telnet Server ekli. ESP'nizin İP numarasını örneğin Putty gibi uzaktan erişim programına girerek bağlantı kurabilirsiniz. Bu şekilde sanki PC'ye bağlıymış gibi TelnetMsg('text'); komutu ile ESP'nin işlemlerini protokol ettirebilirsiniz, aynı zamanda Putty aracılığı ile ESĞ'ye komut gönderip işlemlerde kullanmasını sağlayabilirsiniz. Yani WiFi üzeri Serial Monitör olarak kullanabilirsiniz. 
 
 Zevkli projeler. 
 
